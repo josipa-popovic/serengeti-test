@@ -1,0 +1,7 @@
+<app-post-widget [post]="post" [user]="user" [userList]="userList" [interact]="false"></app-post-widget>
+
+<section class="comments">
+    @for (comment of commentList; track comment) {
+    <app-comment-widget [comment]="comment"></app-comment-widget>
+    }
+</section>

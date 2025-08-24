@@ -1,0 +1,11 @@
+:host {
+    overflow: auto;
+    margin-top: 1rem;
+}
+
+.comments {
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}

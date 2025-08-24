@@ -1,0 +1,15 @@
+<section class="user">
+    <div class="user-profile">
+        <img [src]="user.userImage" [alt]="user.name" />
+    </div>
+    <mat-card class="user-card">
+        <mat-card-header>
+            <mat-card-title>{{user.name}}</mat-card-title>
+            <mat-card-subtitle>@{{user.username}}</mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-content class="user-card-content">
+            <span>Find me at: {{user.company.name}}</span>
+            <i class="user-card-content-primary">{{user.company.catchPhrase}}</i>
+        </mat-card-content>
+    </mat-card>
+</section>

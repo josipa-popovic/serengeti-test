@@ -1,0 +1,28 @@
+@if (getUser(post.userId); as postAuthor) {
+<mat-card class="post-card" [class.interact]="interact">
+    <mat-card-header>
+        <img [src]="postAuthor.userImage" [alt]="postAuthor.name" class="post-header-image" mat-card-avatar />
+        <mat-card-title>{{post.title}}</mat-card-title>
+        <mat-card-subtitle>{{postAuthor.username + ' (@' + postAuthor.username + ')'}}</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+        <p>
+            {{post.body}}
+        </p>
+        <p>
+            {{post.date | date: 'fullDate'}} 🕓 {{post.date | date: 'shortTime'}} 🧡 {{ post.views + ' views'}}
+        </p>
+    </mat-card-content>
+    <mat-card-actions align='end'>
+        {{post.likes}}
+        <button matIconButton (click)="like($event)" [class.liked]="isPostLiked()">
+            <mat-icon>thumb_up</mat-icon>
+        </button>
+
+        {{post.dislikes}}
+        <button matIconButton (click)="dislike($event)" [class.disliked]="isPostDisliked()">
+            <mat-icon>thumb_down</mat-icon>
+        </button>
+    </mat-card-actions>
+</mat-card>
+}

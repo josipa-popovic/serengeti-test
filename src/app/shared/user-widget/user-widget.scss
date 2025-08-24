@@ -1,0 +1,41 @@
+.user {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &-profile {
+        height: 15rem;
+        width: 15rem;
+        border-radius: 999px;
+        background-color: white;
+        padding: 2.5rem;
+        background-color: var(--mat-sys-surface-container-low);
+        border-radius: var(--mat-sys-corner-medium);
+        box-shadow: var(--mat-sys-level1);
+
+        img {
+            width: 15rem;
+            background-size: cover;
+        }
+    }
+
+    &-name {
+        font: var(--mat-sys-headline-small);
+    }
+
+    &-card {
+        margin-top: 1rem;
+        width: 20rem;
+
+        &-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+
+            &-primary {
+                color: var(--mat-sys-primary);
+            }
+        }
+    }
+}

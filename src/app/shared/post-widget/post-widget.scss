@@ -1,0 +1,29 @@
+@use "@angular/material" as mat;
+
+.post-card {
+  max-width: 40rem;
+}
+
+.post-header-image {
+  background-size: cover;
+}
+
+.liked {
+  @include mat.icon-button-overrides(
+    (
+      icon-color: var(--mat-sys-primary)
+    )
+  );
+}
+
+.disliked {
+  @include mat.icon-button-overrides(
+    (
+      icon-color: var(--mat-sys-tertiary)
+    )
+  );
+}
+
+.interact {
+  cursor: pointer;
+}
